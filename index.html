@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Restraunt Form</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Iosevka+Charon+Mono:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <section class="container">
+            <header>Tee Shot Reservation</header>
+            <form action="#" class="form">
+            <div class="input-box">
+                <p>Full Name *</p>
+                <input type="text" placeholder="Enter full name" required>
+            </div>  
+            <div class="input-box">
+                <p>Email Address *</p>
+                <input type="email" placeholder="@" required>
+
+            </div>
+            <div class="column">
+                <div class="input-box">
+                <p>Phone Number *</p>
+                <input type="tel" placeholder="#" required>
+
+            </div>
+
+                <div class="input-box">
+                <p>Date</p>
+                <input type="date" required>
+
+            </div>
+            </div>
+            <div class="party-size">
+            <legend>Party Size</legend>
+            <div class="party">
+                <input type="radio" id="check-1" name="gender" >
+                <label for="check-1">1-2</label>
+            </div>
+            <div class="party">
+                <input type="radio" id="check-3" name="gender">
+                <label for="check-3">3-6</label>
+            </div>
+            <div class="party">
+                <input type="radio" id="check-7" name="gender">
+                <label for="check-7">7+</label>
+            </div>
+            </div>
+
+
+                <div class="input-box">
+                <p>Reservation Time</p>
+                <input type="time" required>
+
+            </div>
+           <fieldset>
+             <div class="party-size">
+            <legend>Allergies</legend>
+            <div class="party">
+                <input type="checkbox" id="allergy-peanut">
+                <label for="allergy-peanut">Peanut</label>
+            </div>
+            <div class="party">
+                <input type="checkbox" id="allergy-soy">
+                <label for="allergy-soy">Soy</label>
+            </div>
+            <div class="party">
+                <input type="checkbox" id="allergy-eggs">
+                <label for="allergy-eggs">Eggs</label>
+            </div>
+             </div>
+           </fieldset>
+            <div class="input-box">
+                <p>Special Request</p>
+                <input type="text">
+
+            </div>
+            <button>Reserve</button>
+            </form>
+        </section>
+
+    </body>
+</html>
